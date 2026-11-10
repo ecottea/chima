@@ -1975,7 +1975,10 @@
     "question": "変身じじい",
     "reading": "ヘンシンジジイ",
     "answer": "イシヘンジン",
-    "extraChar": "ジ"
+    "extraChar": "ジ",
+    "URL": "https://www.youtube.com/watch?v=1wuoutY2zpw",
+    "title": "おじいちゃんがバスケ！？おじいちゃんの正体はNBAの・・・。",
+    "image": "https://i.ytimg.com/vi/1wuoutY2zpw/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AG2BIACwAKKAgwIABABGEYgRihyMA8=&rs=AOn4CLAw3zd1G7HdATcO9ZHFMUpQaxdtdQ"
   },
   {
     "id": 206,
@@ -2013,7 +2016,10 @@
     "question": "カスドラゴン",
     "reading": "カスドラゴン",
     "answer": "ドンカラス",
-    "extraChar": "ゴ"
+    "extraChar": "ゴ",
+    "URL": "https://dic.pixiv.net/a/%E3%82%B8%E3%83%A3%E3%83%A9%E3%83%A9%E3%83%B3%E3%82%AC",
+    "title": "ジャラランガ",
+    "image": "https://dic.pixiv.net/ogp?article_id=4558781&mdate=1790397259"
   },
   {
     "id": 210,
@@ -2591,7 +2597,10 @@
     "question": "部員おる？",
     "reading": "ブインオル",
     "answer": "イオルブ",
-    "extraChar": "ン"
+    "extraChar": "ン",
+    "URL": "https://dic.pixiv.net/a/%E5%BB%83%E9%83%A8",
+    "title": "廃部",
+    "image": "https://dic.pixiv.net/ogp?article_id=11597853&mdate=1785391209"
   },
   {
     "id": 268,
@@ -2730,7 +2739,10 @@
     "question": "拗ねるトトロ",
     "reading": "スネルトトロ",
     "answer": "トルネロス",
-    "extraChar": "ト"
+    "extraChar": "ト",
+    "URL": "https://dic.pixiv.net/a/%E3%83%88%E3%83%88%E3%83%AD",
+    "title": "トトロ",
+    "image": "https://dic.pixiv.net/ogp?article_id=3166&mdate=1787472211"
   },
   {
     "id": 282,
@@ -2828,7 +2840,10 @@
     "question": "やらかす君",
     "reading": "ヤラカスキミ",
     "answer": "ヤミカラス",
-    "extraChar": "キ"
+    "extraChar": "キ",
+    "URL": "https://dic.pixiv.net/a/%E3%83%90%E3%82%AB%E3%83%83%E3%82%BF%E3%83%BC",
+    "title": "バカッター",
+    "image": "https://dic.pixiv.net/ogp?article_id=4248699&mdate=1789984822"
   },
   {
     "id": 292,
@@ -2910,7 +2925,10 @@
     "question": "全部辛い",
     "reading": "ゼンブカライ",
     "answer": "ゼブライカ",
-    "extraChar": "ン"
+    "extraChar": "ン",
+    "URL": "https://www.youtube.com/watch?v=nDaeJiAtbxA",
+    "title": "【ホロ激辛部】いざキッチンへ！極上の激辛料理を作ります【#クッキングテスト】",
+    "image": "https://i.ytimg.com/vi/nDaeJiAtbxA/maxresdefault.jpg"
   },
   {
     "id": 300,
@@ -3581,7 +3599,10 @@
     "question": "色マーカー",
     "reading": "イロマーカー",
     "answer": "マーイーカ",
-    "extraChar": "ロ"
+    "extraChar": "ロ",
+    "URL": "https://dic.pixiv.net/a/%E3%83%9E%E3%83%BC%E3%82%AB%E3%83%BC",
+    "title": "マーカー",
+    "image": "https://dic.pixiv.net/ogp?article_id=4244702&mdate=1724507279"
   },
   {
     "id": 367,
@@ -4052,9 +4073,9 @@
     "reading": "シュランドジル",
     "answer": "ジュラルドン",
     "extraChar": "シ",
-    "URL": "https://dic.pixiv.net/a/%E9%85%92%E4%B9%B1",
-    "title": "酒乱",
-    "image": "https://dic.pixiv.net/ogp?article_id=4221455&mdate=1789873505"
+    "URL": "https://www.youtube.com/watch?v=09Q5DjxI_PI",
+    "title": "酒のやらかしエピソードが一人だけ群を抜いているらでんちゃんｗ【ホロライブ/切り抜き/VTuber/ 白銀ノエル / 雪花ラミィ / 儒烏風亭らでん / 一条莉々華 】",
+    "image": "https://i.ytimg.com/vi/09Q5DjxI_PI/maxresdefault.jpg"
   },
   {
     "id": 416,
@@ -5275,7 +5296,10 @@
     "question": "相撲の日",
     "reading": "スモウノヒ",
     "answer": "モスノウ",
-    "extraChar": "ヒ"
+    "extraChar": "ヒ",
+    "URL": "https://dic.pixiv.net/a/SUMOU",
+    "title": "SUMOU",
+    "image": "https://dic.pixiv.net/ogp?article_id=50660&mdate=1792980549"
   },
   {
     "id": 539,
@@ -7703,9 +7727,9 @@
     "reading": "カバドリヤー",
     "answer": "バリヤード",
     "extraChar": "カ",
-    "URL": "https://dic.pixiv.net/a/%E7%A0%82%E3%83%91",
-    "title": "砂パ",
-    "image": "https://dic.pixiv.net/ogp?article_id=2693536&mdate=1764913427"
+    "URL": "https://www.youtube.com/watch?v=svkZzcwQ9zE",
+    "title": "【ポケモンUSM】現環境に刺さる「カバドリ構築」の使い方おしえます【シングルレート】",
+    "image": "https://i.ytimg.com/vi/svkZzcwQ9zE/maxresdefault.jpg"
   },
   {
     "id": 782,
@@ -7800,7 +7824,10 @@
     "question": "味入れすぎ",
     "reading": "アジイレスギ",
     "answer": "レジアイス",
-    "extraChar": "ギ"
+    "extraChar": "ギ",
+    "URL": "https://dic.pixiv.net/a/%E7%99%BE%E5%91%B3%E3%83%93%E3%83%BC%E3%83%B3%E3%82%BA",
+    "title": "百味ビーンズ",
+    "image": "https://dic.pixiv.net/ogp?article_id=4803362&mdate=1783839179"
   },
   {
     "id": 792,
