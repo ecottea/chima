@@ -8769,7 +8769,10 @@
     "reading": "あらいかこさく",
     "answer": "朝倉海",
     "answerReading": "あさくらかい",
-    "extraChar": "こ"
+    "extraChar": "こ",
+    "URL": "https://dic.pixiv.net/a/%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC",
+    "title": "ポケットモンスター",
+    "image": "https://dic.pixiv.net/ogp?article_id=5568&mdate=1792386794"
   },
   {
     "id": 751,
@@ -10812,18 +10815,6 @@
   },
   {
     "id": 922,
-    "genre": "四字熟語",
-    "question": "トンチキ衣装",
-    "reading": "とんちきいしょう",
-    "answer": "意気消沈",
-    "answerReading": "いきしょうちん",
-    "extraChar": "と",
-    "URL": "https://www.youtube.com/watch?v=QyKEBfhYd2s",
-    "title": "【総集編】画力の無法地帯…もはや予想する気が無い天才絵師のボケ散らかした新衣装予想にツッコミが止まらないホロメン176連発ww【ホロライブ/兎田ぺこら/さくらみこ/獅白ぼたん/雪花ラミィ/切り抜き】",
-    "image": "https://i.ytimg.com/vi/QyKEBfhYd2s/maxresdefault.jpg"
-  },
-  {
-    "id": 923,
     "genre": "ミステリ",
     "question": "全員かざ✕しん派？",
     "reading": "ぜんいんかざしんは",
@@ -10835,7 +10826,7 @@
     "image": "https://i.ytimg.com/vi/uY8OoaYJnb8/maxresdefault.jpg"
   },
   {
-    "id": 924,
+    "id": 923,
     "genre": "お笑いタレント",
     "question": "サバンナから来たよ",
     "reading": "さばんなからきたよ",
@@ -10847,7 +10838,7 @@
     "image": "https://i.ytimg.com/vi/6Q1FtJoS8ig/maxresdefault.jpg"
   },
   {
-    "id": 925,
+    "id": 924,
     "genre": "シンガーソングライター",
     "question": "イカ臭いと知らず",
     "reading": "いかくさいとしらず",
@@ -10859,7 +10850,7 @@
     "image": "https://i.ytimg.com/vi/GKE1YzRyxok/maxresdefault.jpg"
   },
   {
-    "id": 926,
+    "id": 925,
     "genre": "プロゲーマー",
     "question": "限界飯恥じた",
     "reading": "げんかいめしはじた",
@@ -10871,7 +10862,7 @@
     "image": "https://i.ytimg.com/vi/lMkhFi-Q_JY/hqdefault.jpg"
   },
   {
-    "id": 927,
+    "id": 926,
     "genre": "テニス選手",
     "question": "ヒスるまちゅ、難儀",
     "reading": "ひするまちゅなんぎ",
@@ -10883,7 +10874,7 @@
     "image": "https://i.ytimg.com/vi/FsZsigTKQlQ/maxresdefault.jpg"
   },
   {
-    "id": 928,
+    "id": 927,
     "genre": "行政機関",
     "question": "ぼく、限界化なう",
     "reading": "ぼくげんかいかなう",
@@ -10895,7 +10886,7 @@
     "image": "https://i.ytimg.com/vi/EGu1eF0iBiI/maxresdefault.jpg"
   },
   {
-    "id": 929,
+    "id": 928,
     "genre": "歌手",
     "question": "代わりに買わしたの",
     "reading": "かわりにかわしたの",
@@ -10907,7 +10898,7 @@
     "image": "https://i.ytimg.com/vi/oHTR_k_3bWA/maxresdefault.jpg"
   },
   {
-    "id": 930,
+    "id": 929,
     "genre": "フリーアナウンサー",
     "question": "百鬼が枠立てする",
     "reading": "なきりがわくたてする",
@@ -10919,7 +10910,7 @@
     "image": "https://dic.pixiv.net/ogp?article_id=5353435&mdate=1786696925"
   },
   {
-    "id": 931,
+    "id": 930,
     "genre": "東方project",
     "question": "活動は秘めていた",
     "reading": "かつどうはひめていた",
@@ -10931,7 +10922,7 @@
     "image": "https://i.ytimg.com/vi/CHG2GQEbTzg/maxresdefault.jpg"
   },
   {
-    "id": 932,
+    "id": 931,
     "genre": "イベント",
     "question": "箱爆散食らい、完",
     "reading": "はこばくさんくらいかん",
@@ -10943,7 +10934,7 @@
     "image": "https://i.ytimg.com/vi/7NyvgQY_GcY/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBNJjgShCShLk2NhzsMpproFnP4fA"
   },
   {
-    "id": 933,
+    "id": 932,
     "genre": "暖房",
     "question": "トークデッキカンペ",
     "reading": "とーくでっきかんぺ",
@@ -10955,7 +10946,7 @@
     "image": "https://i.ytimg.com/vi/tkZzjEBQ2Fk/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAaLzl_8DDgj66rrUBhjg6gQg4KgB&rs=AOn4CLBp2ysBjwMB1kI5RhdAWkN5bjHSiw&usqp=CBU"
   },
   {
-    "id": 934,
+    "id": 933,
     "genre": "お笑いトリオ",
     "question": "4000円投資",
     "reading": "よんせんえんとうし",
@@ -10967,7 +10958,7 @@
     "image": "https://i.ytimg.com/vi/wulGt37WocM/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDE62JX-6yp28ti5hlD5hVDYHrDBg"
   },
   {
-    "id": 935,
+    "id": 934,
     "genre": "植物学",
     "question": "即完売",
     "reading": "そくかんばい",
@@ -10979,7 +10970,7 @@
     "image": "https://i.ytimg.com/vi/XsZI51tqYPU/maxresdefault.jpg"
   },
   {
-    "id": 936,
+    "id": 935,
     "genre": "女優",
     "question": "キルログ吐く",
     "reading": "きるろぐはく",
@@ -10991,7 +10982,7 @@
     "image": "https://i.ytimg.com/vi/TELChQCXa0o/maxresdefault.jpg"
   },
   {
-    "id": 937,
+    "id": 936,
     "genre": "武器",
     "question": "ファンアート",
     "reading": "ふぁんあーと",
@@ -11003,7 +10994,7 @@
     "image": "https://i.ytimg.com/vi/76JNjp8edO4/oardefault.jpg?sqp=-oaymwEsCJUDENAFSFqQAgHyq4qpAxsIARUAAIhC2AEB4gEKCBgQAhgGOAFAAbgC8xg=&rs=AOn4CLBTkZ4P5xvJ9Ki5VIwUCnHFmFi1RQ"
   },
   {
-    "id": 938,
+    "id": 937,
     "genre": "妖怪",
     "question": "禁：ゆかオナ",
     "reading": "きんゆかおな",
@@ -11015,7 +11006,7 @@
     "image": "https://i.ytimg.com/vi/OHjX1pYdEvA/maxresdefault.jpg"
   },
   {
-    "id": 939,
+    "id": 938,
     "genre": "お笑い芸人",
     "question": "風邪引いた、だる…",
     "reading": "かぜひいただる",
@@ -11027,7 +11018,7 @@
     "image": "https://i.ytimg.com/vi/GI9_5mwamh4/maxresdefault.jpg"
   },
   {
-    "id": 940,
+    "id": 939,
     "genre": "都道府県",
     "question": "ボロ負け瀕死",
     "reading": "ぼろまけひんし",
@@ -11039,7 +11030,7 @@
     "image": "https://i.ytimg.com/vi/_AORHt4kEAY/maxresdefault.jpg"
   },
   {
-    "id": 941,
+    "id": 940,
     "genre": "スポーツ用具",
     "question": "Hey Siriちゃん！",
     "reading": "へいしりちゃん",
@@ -11051,7 +11042,7 @@
     "image": "https://i.ytimg.com/vi/u-80JhKADAs/maxresdefault.jpg"
   },
   {
-    "id": 942,
+    "id": 941,
     "genre": "ホテル",
     "question": "「４ねｗ」という子",
     "reading": "よんねというこ",
@@ -11063,7 +11054,7 @@
     "image": "https://i.ytimg.com/vi/mq90neVY-XI/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLC_J14xNFUQabs0N40gLP1TkQvGaw"
   },
   {
-    "id": 943,
+    "id": 942,
     "genre": "調味料",
     "question": "ノーデス走行",
     "reading": "のーですそうこう",
@@ -11075,7 +11066,7 @@
     "image": "https://i.ytimg.com/vi/WVPhS9uXavw/maxresdefault.jpg"
   },
   {
-    "id": 944,
+    "id": 943,
     "genre": "飲料",
     "question": "銀行でチャカ",
     "reading": "ぎんこうでちゃか",
@@ -11087,7 +11078,7 @@
     "image": "https://i.ytimg.com/vi/kllpeUi9HKo/maxresdefault.jpg"
   },
   {
-    "id": 945,
+    "id": 944,
     "genre": "年中行事",
     "question": "焼肉臭が…",
     "reading": "やきにくしゅうが",
@@ -11099,7 +11090,7 @@
     "image": "https://i.ytimg.com/vi/lR3i1uaY9hw/maxresdefault.jpg"
   },
   {
-    "id": 946,
+    "id": 945,
     "genre": "アドベンチャーゲーム",
     "question": "再落選した…",
     "reading": "さいらくせんした",
@@ -11111,7 +11102,7 @@
     "image": "https://i.ytimg.com/vi/cmO1Z9cfmCE/maxresdefault.jpg"
   },
   {
-    "id": 947,
+    "id": 946,
     "genre": "経済学",
     "question": "イキスギなマリン",
     "reading": "いきすぎなまりん",
@@ -11123,7 +11114,7 @@
     "image": "https://i.ytimg.com/vi/nl_mkE_TIVA/maxresdefault.jpg"
   },
   {
-    "id": 948,
+    "id": 947,
     "genre": "世界地理",
     "question": "運営と話",
     "reading": "うんえいとはなし",
@@ -11135,9 +11126,9 @@
     "image": "https://i.ytimg.com/vi/_QB7lETLybw/maxresdefault.jpg"
   },
   {
-    "id": 949,
+    "id": 948,
     "genre": "海外ドラマ",
-    "question": "F**k！家出する！",
+    "question": "Fuck！家出する！",
     "reading": "ふぁっくいえでする",
     "answer": "X-ファイル",
     "answerReading": "えっくすふぁいる",
@@ -11147,7 +11138,7 @@
     "image": "https://i.ytimg.com/vi/7ZC5ohxkHJY/maxresdefault.jpg"
   },
   {
-    "id": 950,
+    "id": 949,
     "genre": "環境問題",
     "question": "音が少し貫通",
     "reading": "おとがすこしかんつう",
@@ -11159,7 +11150,7 @@
     "image": "https://i.ytimg.com/vi/lNFB4t6Y8UU/maxresdefault.jpg"
   },
   {
-    "id": 951,
+    "id": 950,
     "genre": "弾幕STG",
     "question": "ウチで冷凍保存",
     "reading": "うちでれいとうほぞん",
@@ -11171,7 +11162,7 @@
     "image": "https://i.ytimg.com/vi/XxTkha20_GE/oardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLAYENqZLw42gIOQM-ypxAP9iP23tA"
   },
   {
-    "id": 952,
+    "id": 951,
     "genre": "歴史上の人物",
     "question": "雪夜、堀登場",
     "reading": "ゆきよほりとうじょう",
@@ -11183,7 +11174,7 @@
     "image": "https://i.ytimg.com/vi/53u8wDh242Y/maxresdefault.jpg"
   },
   {
-    "id": 953,
+    "id": 952,
     "genre": "総合格闘家",
     "question": "朝から家出するんや",
     "reading": "あさからいえでするんや",
@@ -11195,7 +11186,7 @@
     "image": "https://i.ytimg.com/vi/bbBKBg441GM/maxresdefault.jpg"
   },
   {
-    "id": 954,
+    "id": 953,
     "genre": "クラシック音楽",
     "question": "金玉無い淑女",
     "reading": "きんたまないしゅくじょ",
@@ -11207,7 +11198,7 @@
     "image": "https://i.ytimg.com/vi/wf9mkn3Et4w/maxresdefault.jpg"
   },
   {
-    "id": 955,
+    "id": 954,
     "genre": "日本の市",
     "question": "しっぽ下げろ",
     "reading": "しっぽさげろ",
@@ -11219,7 +11210,7 @@
     "image": "https://i.ytimg.com/vi/hiAPq5OWKGQ/hqdefault.jpg"
   },
   {
-    "id": 956,
+    "id": 955,
     "genre": "【推しの子】",
     "question": "アホの死因",
     "reading": "あほのしいん",
@@ -11231,7 +11222,7 @@
     "image": "https://i.ytimg.com/vi/-aU2u0gEZfg/maxresdefault.jpg"
   },
   {
-    "id": 957,
+    "id": 956,
     "genre": "女優",
     "question": "寝巻き着た堀",
     "reading": "ねまききたほり",
@@ -11243,7 +11234,7 @@
     "image": "https://dic.pixiv.net/ogp?article_id=11645742&mdate=1795271295"
   },
   {
-    "id": 958,
+    "id": 957,
     "genre": "現代物理学",
     "question": "小3ロリ",
     "reading": "しょうさんろり",
@@ -11255,7 +11246,7 @@
     "image": "https://dic.pixiv.net/ogp?article_id=2591&mdate=1768128522"
   },
   {
-    "id": 959,
+    "id": 958,
     "genre": "ボカロ曲",
     "question": "二作目の粗",
     "reading": "にさくめのあら",
@@ -11267,7 +11258,7 @@
     "image": "https://dic.pixiv.net/ogp?article_id=5302152&mdate=1728811797"
   },
   {
-    "id": 960,
+    "id": 959,
     "genre": "光",
     "question": "ガセ全盛期",
     "reading": "がせぜんせいき",
@@ -11279,7 +11270,7 @@
     "image": "https://i.ytimg.com/vi/BeayUCUMOwg/maxresdefault.jpg"
   },
   {
-    "id": 961,
+    "id": 960,
     "genre": "東京卍リベンジャーズ",
     "question": "マジの4浪さ",
     "reading": "まじのよんろうさ",
@@ -11291,7 +11282,7 @@
     "image": "https://i.ytimg.com/vi/SB16zzxFI0U/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHSBoAC4AOKAgwIABABGGUgXChNMA8=&rs=AOn4CLDPIjVddDozMwFdi0P7kz27uhpy8w"
   },
   {
-    "id": 962,
+    "id": 961,
     "genre": "カクテル",
     "question": "次回、俺死すん？",
     "reading": "じかいおれしすん",
@@ -11303,7 +11294,7 @@
     "image": "https://i.ytimg.com/vi/tMimdNPpCcQ/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHeA4AC6AKKAgwIABABGGUgZShYMA8=&rs=AOn4CLAVcq4Ph5rcU_jm1tCgPproBuzfkQ"
   },
   {
-    "id": 963,
+    "id": 962,
     "genre": "日本史",
     "question": "本社の誤爆",
     "reading": "ほんしゃのごばく",
@@ -11315,7 +11306,7 @@
     "image": "https://i.ytimg.com/vi/EJ509RKcDuU/maxresdefault.jpg"
   },
   {
-    "id": 964,
+    "id": 963,
     "genre": "男性アイドルグループ",
     "question": "罵倒禁止法",
     "reading": "ばとうきんしほう",
@@ -11327,7 +11318,7 @@
     "image": "https://i.ytimg.com/vi/Bs4kM9UFVlg/maxresdefault.jpg"
   },
   {
-    "id": 965,
+    "id": 964,
     "genre": "理科",
     "question": "遺伝的文化",
     "reading": "いでんてきぶんか",
@@ -11339,7 +11330,7 @@
     "image": "https://dic.pixiv.net/ogp?article_id=4274198&mdate=1782441435"
   },
   {
-    "id": 966,
+    "id": 965,
     "genre": "サンドボックスゲーム",
     "question": "犬止まらん、吹くｗ",
     "reading": "いぬとまらんふく",
@@ -11351,7 +11342,7 @@
     "image": "https://i.ytimg.com/vi/nH-O3j1U1_I/hqdefault.jpg"
   },
   {
-    "id": 967,
+    "id": 966,
     "genre": "社会科",
     "question": "え？つま先に棒？",
     "reading": "えつまさきにぼう",
@@ -11363,7 +11354,7 @@
     "image": "https://i.ytimg.com/vi/f_vUcvO36ZI/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-A4ACgAOKAgwIABABGGUgWShIMA8=&rs=AOn4CLD-Scz41lBoa5-N3whndr-LHSZPMA"
   },
   {
-    "id": 968,
+    "id": 967,
     "genre": "賞",
     "question": "魔少年が居た",
     "reading": "ましょうねんがいた",
@@ -11374,7 +11365,7 @@
     "title": "魔少年Ｄ．Ｔ"
   },
   {
-    "id": 969,
+    "id": 968,
     "genre": "無機化学",
     "question": "先行お会計",
     "reading": "せんこうおかいけい",
@@ -11386,7 +11377,7 @@
     "image": "https://i.ytimg.com/vi/VHsgbbMI4pQ/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBLYsIDZdWZb5st4BgKXSb0WEC1bA"
   },
   {
-    "id": 970,
+    "id": 969,
     "genre": "合唱曲",
     "question": "飲酒調査だ",
     "reading": "いんしゅちょうさだ",
@@ -11398,7 +11389,7 @@
     "image": "https://i.ytimg.com/vi/QFM0TGkpgUY/maxresdefault.jpg"
   },
   {
-    "id": 971,
+    "id": 970,
     "genre": "天文",
     "question": "海苔描く印刷だな",
     "reading": "のりかくいんさつだな",
@@ -11410,7 +11401,7 @@
     "image": "https://i.ytimg.com/vi/Y91Rmcga44k/maxresdefault.jpg"
   },
   {
-    "id": 972,
+    "id": 971,
     "genre": "特撮",
     "question": "ろんとそらる、歌うま！",
     "reading": "ろんとそらるうたうま",
@@ -11422,7 +11413,7 @@
     "image": "https://i.ytimg.com/vi/nPVWBzDuE8U/maxresdefault.jpg"
   },
   {
-    "id": 973,
+    "id": 972,
     "genre": "ラノベ・アニメ",
     "question": "許可の無い替え歌",
     "reading": "きょかのないかえうた",
@@ -11434,7 +11425,7 @@
     "image": "https://i.ytimg.com/vi/OTCECHa_a38/maxresdefault.jpg"
   },
   {
-    "id": 974,
+    "id": 973,
     "genre": "スマホゲーム",
     "question": "怒る修羅ロックやわ",
     "reading": "いかるしゅらろっくやわ",
@@ -11444,5 +11435,29 @@
     "URL": "https://www.nicovideo.jp/watch/sm7412040",
     "title": "切れすぎておかしくなった少年（暴走モード）",
     "image": "https://nicovideo.cdn.nimg.jp/thumbnails/7412040/7412040"
+  },
+  {
+    "id": 974,
+    "genre": "ネットスラング",
+    "question": "柔らかいな",
+    "reading": "やわらかいな",
+    "answer": "やらないか",
+    "answerReading": "やらないか",
+    "extraChar": "わ",
+    "URL": "https://dic.pixiv.net/a/%E3%82%84%E3%82%8F%E3%82%89%E3%81%8B%E3%82%B9%E3%83%9E%E3%83%9B",
+    "title": "やわらかスマホ",
+    "image": "https://dic.pixiv.net/ogp?article_id=4251724&mdate=1777608344"
+  },
+  {
+    "id": 975,
+    "genre": "あおぎり高校",
+    "question": "チラチラ見ようよ",
+    "reading": "ちらちらみようよ",
+    "answer": "千代浦蝶美",
+    "answerReading": "ちようらちよみ",
+    "extraChar": "ら",
+    "URL": "https://www.youtube.com/watch?v=7qUb1R5a7Tg",
+    "title": "お前さっき俺らが着替えてる時チラチラ見てただろ【MUR】",
+    "image": "https://i.ytimg.com/vi/7qUb1R5a7Tg/maxresdefault.jpg"
   }
 ]
